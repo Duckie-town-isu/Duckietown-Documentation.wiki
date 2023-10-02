@@ -1,4 +1,4 @@
-# ARC
+# Autonomous Systems Lab
 
 Welcome to the Autonomous Systems Lab!
 
