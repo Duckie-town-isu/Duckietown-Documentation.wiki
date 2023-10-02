@@ -1,8 +1,8 @@
 # ARC
 
-Welcome to Autonomous Robotics Club!
+Welcome to the Autonomous Systems Lab!
 
 Here are a few handy links
 
-- [ARC Tutorials](Tutorial/Tutorial) will help you get started with ROS and OpenCV
+- [Basic Tutorials](Tutorial/Tutorial) will help you get started with ROS and OpenCV
 - [Duckietown Documentation](https://docs.duckietown.org/daffy/)
