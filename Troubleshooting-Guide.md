@@ -1,1 +1,1 @@
-Work in Progress
+Currently this is where the information is [Google Docs](https://docs.google.com/document/d/1qSGFnqZD3QuC0borIBNSp9t2m2AQoKG7TIMtBCUEYVA/edit?usp=sharing)
